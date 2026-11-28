@@ -5,7 +5,7 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/white-cat',
+  base: '/white-cat/',
   plugins: [
     react(),
     tailwindcss(),

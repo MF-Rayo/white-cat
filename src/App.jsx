@@ -21,7 +21,7 @@ function App() {
   }, [])
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <div className="bg-(--background) text-(--text) transition-colors duration-300 h-screen relative overflow-hidden">
     
         <div className={`fixed top-0 left-0 h-screen z-50 transition-all duration-300 will-change-[width]
