@@ -59,7 +59,7 @@ export function Sidebar({ sidebarOpen, setSidebarOpen, changeTheme, theme }) {
     const title = "White Cat"
 
     return (
-        <aside className="sticky h-screen w-full px-4 py-4 flex flex-col gap-8 
+        <aside className="sticky h-dvh w-full px-4 py-4 flex flex-col gap-8 
             bg-(--card) border-r border-(--border) transition-all duration-300">
     
             <div className={`flex items-center gap-4 ${sidebarOpen ? "justify-start" : "justify-center"}`}>
