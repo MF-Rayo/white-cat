@@ -1,0 +1,9 @@
+* {
+  --margin:           20px;
+  --spacing:          4px;
+  --padding:          8px; 
+  --gap:              8px;
+  --nav-radius:       10px;         
+  --card-radius:      10px;
+  --badge-radius:     16px; 
+}

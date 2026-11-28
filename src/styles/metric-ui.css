@@ -1,0 +1,19 @@
+/* ESTILO PARA LAS CARDS KPI - METRICui */
+/* https://www.metricui.com/docs/guides/theming */
+
+.card-metricui {
+  background-color: var(--card);
+  border-radius:    var(--card-radius);
+  border:           1px solid var(--border);
+  padding:          1rem; 
+
+  --foreground:     var(--text);
+  --background:     var(--card);
+  --card-glow:      var(--border);
+  --muted:          var(--text-secondary);
+  --accent:         var(--primary);
+}
+
+.nav-metricui {
+  --accent:         var(--primary);
+}
