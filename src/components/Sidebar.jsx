@@ -10,7 +10,7 @@ function CustomLabel({ sidebarOpen, label }){
         <>
         {!sidebarOpen && (
             <span
-                className="pointer-events-none absolute left-full ml-4 z-50
+                className="pointer-events-none absolute left-full ml-2 z-50
                 whitespace-nowrap rounded-r-lg px-3 py-1.5 text-sm font-semibold
                 bg-(--card) text-(--text) border border-(--border) border-l-transparent
                 opacity-0 -translate-x-1 transition-all duration-150
@@ -59,7 +59,7 @@ export function Sidebar({ sidebarOpen, setSidebarOpen, changeTheme, theme }) {
     const title = "White Cat"
 
     return (
-        <aside className="sticky h-dvh w-full px-4 py-4 flex flex-col gap-8 
+        <aside className="sticky h-dvh w-full px-2 py-4 flex flex-col gap-8 
             bg-(--card) border-r border-(--border) transition-all duration-300">
     
             <div className={`flex items-center gap-4 ${sidebarOpen ? "justify-start" : "justify-center"}`}>
@@ -76,7 +76,7 @@ export function Sidebar({ sidebarOpen, setSidebarOpen, changeTheme, theme }) {
 
             <button className={`absolute top-2 z-50 p-2 rounded-md bg-(--card) 
                 border border-(--border) cursor-pointer transition-all duration-300 
-                flex items-center justify-center ${sidebarOpen ? "left-65" : "left-22"}`}
+                flex items-center justify-center ${sidebarOpen ? "left-65" : "left-16"}`}
                 onClick={() => setSidebarOpen(!sidebarOpen)}
             >
                 {sidebarOpen ? (
@@ -100,6 +100,7 @@ export function Sidebar({ sidebarOpen, setSidebarOpen, changeTheme, theme }) {
             </nav>
 
             <div className="flex-col">
+                
                 {linksNav.linksButton.map(({ icon, label, to }) => (
                     <CustomNav
                         key={label}
