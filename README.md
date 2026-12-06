@@ -4,15 +4,14 @@
 
 **Demo:** [https://mf-rayo.github.io/white-cat/](https://mf-rayo.github.io/white-cat/)
 
----
+## Themes
 
-## Objetivo del Proyecto
-
-El objetivo principal de **White Cat** no es ser un producto comercial ni un servicio de noticias definitivo, sino servir como un **entorno de pruebas**:
-
-* Consumo de APIs públicas y parseo de feeds RSS en segundo plano en un rango de 40 a 60 min.
-* Manejo de estado, contextos y enrutamiento en **React**.
-* Modelado y optimización de consultas asíncronas con **FastAPI** y **SQLAlchemy**.
+| Dark Mode | Light Mode |
+| :---: | :---: |
+| <img width="1917" height="902" alt="imagen" src="https://github.com/user-attachments/assets/4ff1cf4c-481e-48c7-9d64-7540728065d1" /> | <img width="1912" height="905" alt="imagen" src="https://github.com/user-attachments/assets/ea01ce3b-8784-4fd6-b62b-d84a216a4a4c" /> |
+|<img width="1917" height="900" alt="imagen" src="https://github.com/user-attachments/assets/919703ab-b779-4969-9699-e60c2272b2b7" /> | <img width="1917" height="911" alt="imagen" src="https://github.com/user-attachments/assets/a5259546-f600-4933-93ef-87a9d4f071ea" /> |
+| <img width="1917" height="912" alt="imagen" src="https://github.com/user-attachments/assets/edb785fe-2962-4407-9c20-d4d73b1ea05d" /> | <img width="1916" height="910" alt="imagen" src="https://github.com/user-attachments/assets/9b578eed-52bc-4906-b99f-b757a4e16e6c" /> |
+| <img width="1917" height="906" alt="imagen" src="https://github.com/user-attachments/assets/562c6560-61c0-4b29-823d-1f1163384456" /> | <img width="1915" height="902" alt="imagen" src="https://github.com/user-attachments/assets/9049fcb0-37e2-4f8f-b5e6-3239e6fd9519" /> |
 
 ---
 
